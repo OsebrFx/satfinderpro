@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ==================== APP IDENTITY ==================== -->
+    <string name="app_name">SatFinder Pro</string>
+    <string name="app_tagline">Professional Satellite Alignment Tool</string>
+
+    <!-- ==================== AUTHENTICATION ==================== -->
+    <string name="login_title">Connexion</string>
+    <string name="register_title">Créer un compte</string>
+    <string name="email">Adresse e-mail</string>
+    <string name="email_hint">votre@email.com</string>
+    <string name="password">Mot de passe</string>
+    <string name="name">Nom complet</string>
+    <string name="confirm_password">Confirmer le mot de passe</string>
+    <string name="btn_login">Se connecter</string>
+    <string name="btn_register">S\'inscrire</string>
+    <string name="no_account">Pas encore de compte ?</string>
+    <string name="have_account">Déjà un compte ?</string>
+    <string name="link_register">Créer un compte</string>
+    <string name="link_login">Se connecter</string>
+    <string name="test_account_hint">Triple-clic rapide pour le mode testeur</string>
+
+    <!-- ==================== MAIN SCREEN ==================== -->
+    <string name="satellite_finder">SatFinder Pro</string>
+    <string name="select_satellite">Sélectionner un satellite</string>
+    <string name="target_satellite">Satellite cible</string>
+    <string name="current_position">Position actuelle</string>
+    
+    <!-- Data Labels -->
+    <string name="azimuth_label">AZIMUTH</string>
+    <string name="elevation_label">ÉLÉVATION</string>
+    <string name="polarization_label">POLARISATION</string>
+    <string name="azimuth">Azimut</string>
+    <string name="elevation">Élévation</string>
+    <string name="polarization">Polarisation</string>
+    
+    <!-- Directions -->
+    <string name="direction_east">Est</string>
+    <string name="direction_west">Ouest</string>
+    <string name="direction_northeast">Nord-Est</string>
+    <string name="direction_northwest">Nord-Ouest</string>
+    <string name="direction_southeast">Sud-Est</string>
+    <string name="direction_southwest">Sud-Ouest</string>
+    <string name="skew_clockwise">Sens horaire</string>
+    <string name="skew_counterclockwise">Sens anti-horaire</string>
+
+    <!-- ==================== ALIGNMENT ACTIONS ==================== -->
+    <string name="align_satellite">Aligner le satellite</string>
+    <string name="satellite_aligned">Satellite aligné !</string>
+    <string name="aligning">Alignement en cours…</string>
+    <string name="searching">Recherche en cours…</string>
+    <string name="searching_signal">Recherche du signal…</string>
+    <string name="save_alignment">Sauvegarder l\'alignement</string>
+    <string name="button_align_to_save">Aligner pour sauvegarder</string>
+    <string name="button_save_aligned">Satellite aligné — Sauvegarder</string>
+    
+    <!-- ==================== GPS STATUS ==================== -->
+    <string name="gps_searching">Localisation en cours…</string>
+    <string name="gps_active">GPS actif</string>
+    <string name="gps_disabled">GPS désactivé</string>
+    <string name="gps_required_title">Localisation requise</string>
+    <string name="gps_required_message">Veuillez activer la localisation pour calculer l\'alignement du satellite</string>
+
+    <!-- ==================== NAVIGATION ==================== -->
+    <string name="logout">Déconnexion</string>
+    <string name="history">Historique</string>
+    <string name="back">Retour</string>
+    <string name="close">Fermer</string>
+
+    <!-- ==================== SATELLITE NAMES ==================== -->
+    <string name="nilesat">Nilesat (7°W)</string>
+    <string name="astra">Astra (19.2°E)</string>
+    <string name="eutelsat">Eutelsat (7°E)</string>
+    <string name="hotbird">Hotbird (13°E)</string>
+    <string name="arabsat">Arabsat (26°E)</string>
+    <string name="yamal">Yamal (90°E)</string>
+    <string name="intelsat">Intelsat (64°W)</string>
+    <string name="telstar">Telstar (15°W)</string>
+    <string name="hispasat">Hispasat (30°W)</string>
+    <string name="turksat">Turksat (42°E)</string>
+
+    <!-- ==================== COMPASS DIRECTIONS ==================== -->
+    <string name="north">N</string>
+    <string name="south">S</string>
+    <string name="east">E</string>
+    <string name="west">O</string>
+    <string name="northeast">NE</string>
+    <string name="northwest">NO</string>
+    <string name="southeast">SE</string>
+    <string name="southwest">SO</string>
+
+    <!-- ==================== GUIDANCE SYSTEM ==================== -->
+    <string name="guidance_searching">Recherche du satellite…</string>
+    <string name="guidance_move_left">Tournez légèrement à gauche</string>
+    <string name="guidance_move_right">Tournez légèrement à droite</string>
+    <string name="guidance_move_up">Inclinez vers le haut</string>
+    <string name="guidance_move_down">Inclinez vers le bas</string>
+    <string name="guidance_move_left_up">Tournez à gauche et inclinez vers le haut</string>
+    <string name="guidance_move_right_up">Tournez à droite et inclinez vers le haut</string>
+    <string name="guidance_move_left_down">Tournez à gauche et inclinez vers le bas</string>
+    <string name="guidance_move_right_down">Tournez à droite et inclinez vers le bas</string>
+    <string name="guidance_almost">Vous y êtes presque…</string>
+    <string name="guidance_perfect">Alignement parfait !</string>
+    <string name="guidance_aligned">SATELLITE ALIGNÉ</string>
+
+    <!-- ==================== ALIGNMENT QUALITY ==================== -->
+    <string name="quality_excellent">Signal excellent</string>
+    <string name="quality_good">Signal bon</string>
+    <string name="quality_fair">Signal moyen</string>
+    <string name="quality_poor">Signal faible</string>
+    <string name="quality_critical">Signal critique</string>
+    <string name="quality_not_found">Signal non détecté</string>
+
+    <!-- ==================== ALIGNMENT FEEDBACK ==================== -->
+    <string name="move_left">Déplacer à gauche</string>
+    <string name="move_right">Déplacer à droite</string>
+    <string name="move_up">Incliner vers le haut</string>
+    <string name="move_down">Incliner vers le bas</string>
+    <string name="perfect_alignment">Alignement parfait !</string>
+    <string name="adjustment_required">Ajustement requis</string>
+    <string name="approaching">Vous approchez…</string>
+    <string name="maintain_position">Maintenez cette position</string>
+
+    <!-- ==================== HISTORY ==================== -->
+    <string name="alignment_history">Historique des alignements</string>
+    <string name="delete">Supprimer</string>
+    <string name="clear_all">Tout effacer</string>
+    <string name="no_history">Aucun historique disponible</string>
+    <string name="no_history_message">Vos alignements sauvegardés apparaîtront ici</string>
+    <string name="date">Date</string>
+    <string name="time">Heure</string>
+    <string name="coordinates">Coordonnées</string>
+    <string name="satellite">Satellite</string>
+    <string name="signal_quality">Qualité du signal</string>
+
+    <!-- ==================== MESSAGES ==================== -->
+    <string name="gps_required">La localisation GPS est requise pour cette fonctionnalité</string>
+    <string name="permission_required">Autorisation requise</string>
+    <string name="permission_denied">Autorisation refusée</string>
+    <string name="sensor_not_available">Capteur non disponible sur cet appareil</string>
+    <string name="sensor_calibration">Veuillez calibrer les capteurs en effectuant des mouvements en 8</string>
+    <string name="save_success">Alignement sauvegardé avec succès</string>
+    <string name="delete_success">Suppression effectuée</string>
+    <string name="delete_confirmation">Voulez-vous vraiment supprimer cet alignement ?</string>
+    <string name="clear_confirmation">Voulez-vous vraiment supprimer tout l\'historique ?</string>
+    <string name="yes">Oui</string>
+    <string name="no">Non</string>
+    <string name="cancel">Annuler</string>
+    <string name="ok">OK</string>
+    <string name="error">Une erreur s\'est produite</string>
+    <string name="try_again">Réessayer</string>
+
+    <!-- ==================== ACCESSIBILITY ==================== -->
+    <string name="accessibility_history">Afficher l\'historique</string>
+    <string name="accessibility_logout">Se déconnecter</string>
+    <string name="accessibility_aligned">Satellite aligné avec succès</string>
+    <string name="accessibility_compass">Boussole d\'alignement satellite</string>
+    <string name="accessibility_signal_strength">Force du signal : %1$d pour cent</string>
+    <string name="accessibility_direction_guidance">Guidage directionnel : %1$s</string>
+    <string name="accessibility_save_alignment">Sauvegarder l\'alignement actuel</string>
+    <string name="accessibility_gps_status">Statut GPS : %1$s</string>
+    <string name="accessibility_satellite_selector">Sélecteur de satellite</string>
+
+    <!-- ==================== TUTORIAL / ONBOARDING ==================== -->
+    <string name="tutorial_title_1">Bienvenue sur SatFinder Pro</string>
+    <string name="tutorial_desc_1">L\'outil professionnel d\'alignement satellite. Pointez votre antenne avec précision.</string>
+    <string name="tutorial_title_2">Sélectionnez votre satellite</string>
+    <string name="tutorial_desc_2">Choisissez le satellite cible dans la liste déroulante.</string>
+    <string name="tutorial_title_3">Suivez les flèches</string>
+    <string name="tutorial_desc_3">Les flèches animées vous indiquent la direction à suivre pour aligner parfaitement votre antenne.</string>
+    <string name="tutorial_title_4">Alignez et sauvegardez</string>
+    <string name="tutorial_desc_4">Quand le satellite est aligné, le bouton devient vert. Sauvegardez votre réglage.</string>
+    <string name="tutorial_skip">Passer</string>
+    <string name="tutorial_next">Suivant</string>
+    <string name="tutorial_done">Commencer</string>
+</resources>
